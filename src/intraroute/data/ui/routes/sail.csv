@@ -2,7 +2,7 @@ sail1west,mainline,1,Nansei Gintra,sailKAZ,Kazeshima,Ferry Terminal,,
 sail1east,mainline,1,Nansei Gintra,sailZQW,Zaquar,Winfrey Waterport,,
 sail1Anorth,branch,1a,Estival Zephyr,sailZQW,Zaquar,Winfrey Waterport,,
 sail1Asouth,branch,1a,Estival Zephyr,sailTUN,Tung Wan,Queen Elizabeth II Seaport,,
-sail1Bnorth,branch,1b,Weezer Line,sailWEZ,Deadbush,Port of Weezerville,sailTMB,sailSJU
+sail1Bnorth,branch,1b,Weezer Line,sailWEZ,Deadbush,Port of Weezerville,sailTBM,sailSJU
 sail1Bsouth,branch,1b,Weezer Line,sailNWB,Newbourne,null,,
 sail1Cnorth,branch,1c,Nansei Regional,sailSHN,Shenghua,International Ferry Terminal,,
 sail1Csouth,branch,1c,Nansei Regional,sailSHA,Shahai,Ferry Terminal,,
